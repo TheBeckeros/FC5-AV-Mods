@@ -2,7 +2,16 @@
 
 Osm volitelných balíčků pro PC. Pro stažení se přihlas na GitHub účtem, který má přístup k repozitáři. Klikni na **Code → Download ZIP** a archiv rozbal. Jednotlivé mody najdeš také ve složce [packages](packages).
 
-## Instalace
+## První spuštění a aktualizace na Windows
+
+1. Připrav si nainstalovaný Far Cry 5. Ukonči hru i Mod Installer a před instalací zálohuj pozice.
+2. V rozbaleném ZIPu spusť dvojklikem **AV-FC5.cmd**. Při prvním spuštění potřebuješ internet. Skript stáhne [oficiální Mod Installer](https://downloads.fcmodding.com/all/mod-installer/), ověří SHA-256 a připraví osm balíčků v `%LOCALAPPDATA%\AV-FC5\FCModInstaller`. Autor nepovoluje nahrání programu na jiné weby.
+3. V otevřeném instalátoru podle potřeby vyber `FarCry5.exe`, zaškrtni požadované mody v kategorii **AV** a potvrď instalaci. Příprava sama hru nemění.
+4. **Pro aktualizaci** stáhni [nový ZIP z main](https://github.com/TheBeckeros/FC5-AV-Mods/archive/refs/heads/main.zip) a rozbal ho do nové složky, případně použij `git pull --ff-only` ve svém klonu. Spusť znovu **AV-FC5.cmd** a proveď instalaci v launcheru. Změněné balíčky se před přepsáním zálohují do `%LOCALAPPDATA%\AV-FC5\Backups`. Profil a další mody v této instalaci zůstávají zachované.
+
+Spouštěč používá vlastní složku. Pokud už používáš jinou instalaci Mod Installeru a chceš její nastavení, postupuj ručně. Pro hraní ve čtyřech je zvlášť potřeba [CoopUnlock](https://github.com/zooloo-01/FarCry5-CoopUnlock). Pro samotných osm modů ho nepotřebuješ.
+
+## Ruční instalace
 
 1. Ukonči Far Cry 5. Zálohuj uložené pozice, profil instalátoru a původní balíčky.
 2. Připrav si [Far Cry Mod Installer](https://downloads.fcmodding.com/all/mod-installer/) pro FC5. Do jeho složky `ModifiedFilesFC5` zkopíruj vybrané soubory `.a3` z `packages`. Samotné soubory A3 nerozbaluj.

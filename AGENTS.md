@@ -4,6 +4,8 @@ Tento repozitář obsahuje hotové balíčky Far Cry 5 pro Windows. Přečti REA
 
 ## Příprava a instalace
 
+Na novém PC použij `AV-FC5.cmd` nebo pro přípravu bez spuštění okna `powershell.exe -NoProfile -File .\setup.ps1 -NoLaunch`. Při aktualizaci nejprve stáhni čerstvý ZIP nebo použij `git pull --ff-only`. Zkontroluj existující instalace, aby uživatel nepřišel o svůj výběr. Při změně kontrolního součtu launcheru ověř novou verzi u autora.
+
 1. Porovnej osm souborů A3 v packages se SHA256SUMS podle README. Při neshodě zastav kopírování a zjisti příčinu.
 2. Najdi skutečnou složku FC5ModInstaller.exe a vedle ní ModifiedFilesFC5. Zkontroluj SettingsFC5.xml, poslední log instalátoru a ModInstallerInstalled.bin v kořeni hry. Uložený výběr se může lišit od instalace.
 3. Před přepsáním souborů ověř, že hra i instalátor jsou ukončené. Zálohuj dotčené balíčky, profil a před instalací také pozice a dotčená herní data mimo repozitář. Nemaž další mody ani nepřepisuj osobní volby bez zadání.
