@@ -6,7 +6,7 @@ Tento repozitář obsahuje hotové balíčky Far Cry 5 pro Windows. Přečti REA
 
 Na novém PC použij `AV-FC5.cmd` nebo pro přípravu bez spuštění okna `powershell.exe -NoProfile -File .\setup.ps1 -NoLaunch`. Při aktualizaci nejprve stáhni čerstvý ZIP nebo použij `git pull --ff-only`. Zkontroluj existující instalace, aby uživatel nepřišel o svůj výběr. Při změně kontrolního součtu launcheru ověř novou verzi u autora.
 
-1. Porovnej devět souborů A3 v packages se SHA256SUMS podle README. Při neshodě zastav kopírování a zjisti příčinu.
+1. Porovnej deset souborů A3 v packages se SHA256SUMS podle README. Při neshodě zastav kopírování a zjisti příčinu.
 2. Najdi skutečnou složku FC5ModInstaller.exe a vedle ní ModifiedFilesFC5. Zkontroluj SettingsFC5.xml, poslední log instalátoru a ModInstallerInstalled.bin v kořeni hry. Uložený výběr se může lišit od instalace.
 3. Před přepsáním souborů ověř, že hra i instalátor jsou ukončené. Zálohuj dotčené balíčky, profil a před instalací také pozice a dotčená herní data mimo repozitář. Nemaž další mody ani nepřepisuj osobní volby bez zadání.
 4. Zkopíruj vybrané A3 přímo do ModifiedFilesFC5 a ověř shodu SHA-256. Příprava nabídky končí tímto krokem. Instalaci do hry proveď jen na žádost uživatele.
@@ -15,4 +15,4 @@ Na novém PC použij `AV-FC5.cmd` nebo pro přípravu bez spuštění okna `powe
 
 ## Aktualizace distribuce
 
-Sdílej jen devět názvů uvedených v README. Používej výslovný seznam souborů. Nepřenášej celý pracovní adresář, osobní profil, logy, zálohy ani herní pozice. Ověř čitelnost archivů a jejich popisy, aktualizuj SHA256SUMS a zkontroluj seznam připravených souborů před commitem. Zachovej soukromou viditelnost a původní autorství.
+Sdílej jen deset názvů uvedených v README. Používej výslovný seznam souborů. Nepřenášej celý pracovní adresář, osobní profil, logy, zálohy ani herní pozice. Ověř čitelnost archivů a jejich popisy, aktualizuj SHA256SUMS a zkontroluj seznam připravených souborů před commitem. Zachovej soukromou viditelnost a původní autorství.
