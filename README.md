@@ -1,15 +1,15 @@
 # Far Cry 5 · AV Mods
 
-Osm volitelných balíčků pro PC. Pro stažení se přihlas na GitHub účtem, který má přístup k repozitáři. Klikni na **Code → Download ZIP** a archiv rozbal. Jednotlivé mody najdeš také ve složce [packages](packages).
+Devět volitelných balíčků pro PC. Pro stažení se přihlas na GitHub účtem, který má přístup k repozitáři. Klikni na **Code → Download ZIP** a archiv rozbal. Jednotlivé mody najdeš také ve složce [packages](packages).
 
 ## První spuštění a aktualizace na Windows
 
 1. Připrav si nainstalovaný Far Cry 5. Ukonči hru i Mod Installer a před instalací zálohuj pozice.
-2. V rozbaleném ZIPu spusť dvojklikem **AV-FC5.cmd**. Při prvním spuštění potřebuješ internet. Skript stáhne [oficiální Mod Installer](https://downloads.fcmodding.com/all/mod-installer/), ověří SHA-256 a připraví osm balíčků v `%LOCALAPPDATA%\AV-FC5\FCModInstaller`. Autor nepovoluje nahrání programu na jiné weby.
+2. V rozbaleném ZIPu spusť dvojklikem **AV-FC5.cmd**. Při prvním spuštění potřebuješ internet. Skript stáhne [oficiální Mod Installer](https://downloads.fcmodding.com/all/mod-installer/), ověří SHA-256 a připraví devět balíčků v `%LOCALAPPDATA%\AV-FC5\FCModInstaller`. Autor nepovoluje nahrání programu na jiné weby.
 3. V otevřeném instalátoru podle potřeby vyber `FarCry5.exe`, zaškrtni požadované mody v kategorii **AV** a potvrď instalaci. Příprava sama hru nemění.
 4. **Pro aktualizaci** stáhni [nový ZIP z main](https://github.com/TheBeckeros/FC5-AV-Mods/archive/refs/heads/main.zip) a rozbal ho do nové složky, případně použij `git pull --ff-only` ve svém klonu. Spusť znovu **AV-FC5.cmd** a proveď instalaci v launcheru. Změněné balíčky se před přepsáním zálohují do `%LOCALAPPDATA%\AV-FC5\Backups`. Profil a další mody v této instalaci zůstávají zachované.
 
-Spouštěč používá vlastní složku. Pokud už používáš jinou instalaci Mod Installeru a chceš její nastavení, postupuj ručně. Pro hraní ve čtyřech je zvlášť potřeba [CoopUnlock](https://github.com/zooloo-01/FarCry5-CoopUnlock). Pro samotných osm modů ho nepotřebuješ.
+Spouštěč používá vlastní složku. Pokud už používáš jinou instalaci Mod Installeru a chceš její nastavení, postupuj ručně. Pro hraní ve čtyřech je zvlášť potřeba [CoopUnlock](https://github.com/zooloo-01/FarCry5-CoopUnlock). Pro samotných devět modů ho nepotřebuješ.
 
 ## Ruční instalace
 
@@ -22,6 +22,7 @@ Spouštěč používá vlastní složku. Pokud už používáš jinou instalaci 
 
 | Balíček | Účinek a omezení |
 |---|---|
+| AV Ammo Reserve 2x | Zdvojnásobí rezervu včetně speciální munice, šípů, raket, paliva a bonusů z perků. Puška 120 → 240, s perkem 270 → 540. Zásobníky a vrhací předměty zůstávají stejné. Nekombinuj s Amount of Ammo. |
 | AV Encounters Plus | Pouze pro hostitele kampaně. Násobí rozpoznané skupiny nepřátel. Posádkám za jízdy nepřidává pěšáky. Při 1× je vypnutý. |
 | AV Multiplicator V3 | Přidává kopie označených pěšáků a Angels mezi 10 a 100 m jednorázově. Při 10× přidá devět kopií. Vysoké hodnoty mohou způsobit záseky. |
 | AV Flamethrower 4x | Mění velikost plamene z 12,5 na 50 včetně NPC. Skutečný dosah zapálení zatím není změřený. Nekombinuj s FlamerRange. |
@@ -45,4 +46,4 @@ Get-Content .\SHA256SUMS | ForEach-Object {
 }
 ```
 
-Očekávej osm řádků s OK. [Pokyny pro agenta](AGENTS.md) popisují bezpečnou přípravu instalace.
+Očekávej devět řádků s OK. [Pokyny pro agenta](AGENTS.md) popisují bezpečnou přípravu instalace.

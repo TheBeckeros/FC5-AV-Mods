@@ -18,7 +18,7 @@ foreach ($line in (Get-Content -LiteralPath (Join-Path $PSScriptRoot 'SHA256SUMS
     if ((Get-FileHash -LiteralPath $src).Hash -ne $hash) { throw "Chybny soubor $name" }
     $items.Add($name, $hash)
 }
-if ($items.Count -ne 8) { throw 'Chybi balicky.' }
+if ($items.Count -ne 9) { throw 'Chybi balicky.' }
 if (!(Test-Path -LiteralPath $exe -PathType Leaf)) {
     if (Test-Path -LiteralPath $homeDir) { throw "Neuplna instalace v $homeDir. Zkontroluj slozku." }
     New-Item -ItemType Directory -Force -Path $Root | Out-Null
