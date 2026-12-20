@@ -2,6 +2,8 @@
 
 [**Stáhnout AV Launcher pro Windows**](https://github.com/TheBeckeros/FC5-AV-Mods/releases/latest/download/AV-FC5-Launcher.zip)
 
+**10 modů** · [Výběr modů](#co-zapnout) · [Ruční instalace](#ruční-instalace) · [Balíčky A3](packages) · [Kontrolní součty](SHA256SUMS)
+
 ## Jak začít
 
 1. Rozbal celý ZIP a spusť **AV-FC5.cmd**. Nepotřebuješ účet ani Git. Starý launcher stačí vyměnit jednou.

@@ -1,0 +1,20 @@
+*
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/SHA256SUMS
+!/AV-FC5.cmd
+!/launcher.ps1
+!/updates.ps1
+!/setup.ps1
+!/packages/
+!/packages/AV Ammo Reserve 2x.a3
+!/packages/AV Auto Supplies.a3
+!/packages/AV Encounters Plus.a3
+!/packages/AV Flamethrower 4x.a3
+!/packages/AV Mounted Weapons.a3
+!/packages/AV Multiplicator V3.a3
+!/packages/AV Road Speed.a3
+!/packages/AV Shotgun Spread.a3
+!/packages/AV Skip Intro.a3
+!/packages/AV Weapons.a3
