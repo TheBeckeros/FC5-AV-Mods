@@ -1,0 +1,16 @@
+# Pokyny pro agenta
+
+Tento repozitář obsahuje hotové balíčky Far Cry 5 pro Windows. Přečti README.md a zjisti, zda uživatel hostuje kampaň nebo se připojuje. Komunikuj v jeho jazyce.
+
+## Příprava a instalace
+
+1. Porovnej osm souborů A3 v packages se SHA256SUMS podle README. Při neshodě zastav kopírování a zjisti příčinu.
+2. Najdi skutečnou složku FC5ModInstaller.exe a vedle ní ModifiedFilesFC5. Zkontroluj SettingsFC5.xml, poslední log instalátoru a ModInstallerInstalled.bin v kořeni hry. Uložený výběr se může lišit od instalace.
+3. Před přepsáním souborů ověř, že hra i instalátor jsou ukončené. Zálohuj dotčené balíčky, profil a před instalací také pozice a dotčená herní data mimo repozitář. Nemaž další mody ani nepřepisuj osobní volby bez zadání.
+4. Zkopíruj vybrané A3 přímo do ModifiedFilesFC5 a ověř shodu SHA-256. Příprava nabídky končí tímto krokem. Instalaci do hry proveď jen na žádost uživatele.
+5. Dodrž omezení v README. Encounters Plus patří hostiteli. U rozehrané kampaně zachovej stav Skip Intro. U násobičů upozorni na možné překrytí a výkon. Po instalaci ověř poslední log a seznam skutečně nainstalovaných modů.
+6. V předání odděl kopírování, instalaci, test ve hře a ověření kooperace. Uveď, které kroky byly provedeny a kde je záloha.
+
+## Aktualizace distribuce
+
+Sdílej jen osm názvů uvedených v README. Používej výslovný seznam souborů. Nepřenášej celý pracovní adresář, osobní profil, logy, zálohy ani herní pozice. Ověř čitelnost archivů a jejich popisy, aktualizuj SHA256SUMS a zkontroluj seznam připravených souborů před commitem. Zachovej soukromou viditelnost a původní autorství.
