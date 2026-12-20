@@ -1,15 +1,20 @@
 # Far Cry 5 · AV Mods
 
-Deset volitelných balíčků pro PC. Pro stažení se přihlas na GitHub účtem, který má přístup k repozitáři. Klikni na **Code → Download ZIP** a archiv rozbal. Jednotlivé mody najdeš také ve složce [packages](packages).
+[**Stáhnout AV Launcher pro Windows**](https://github.com/TheBeckeros/FC5-AV-Mods/releases/latest/download/AV-FC5-Launcher.zip)
 
-## První spuštění a aktualizace na Windows
+## Jak začít
 
-1. Připrav si nainstalovaný Far Cry 5. Ukonči hru i Mod Installer a před instalací zálohuj pozice.
-2. V rozbaleném ZIPu spusť dvojklikem **AV-FC5.cmd**. Při prvním spuštění potřebuješ internet. Skript stáhne [oficiální Mod Installer](https://downloads.fcmodding.com/all/mod-installer/), ověří SHA-256 a připraví deset balíčků v `%LOCALAPPDATA%\AV-FC5\FCModInstaller`. Autor nepovoluje nahrání programu na jiné weby.
-3. V otevřeném instalátoru podle potřeby vyber `FarCry5.exe`, zaškrtni požadované mody v kategorii **AV** a potvrď instalaci. Příprava sama hru nemění.
-4. **Pro aktualizaci** stáhni [nový ZIP z main](https://github.com/TheBeckeros/FC5-AV-Mods/archive/refs/heads/main.zip) a rozbal ho do nové složky, případně použij `git pull --ff-only` ve svém klonu. Spusť znovu **AV-FC5.cmd** a proveď instalaci v launcheru. Změněné balíčky se před přepsáním zálohují do `%LOCALAPPDATA%\AV-FC5\Backups`. Profil a další mody v této instalaci zůstávají zachované.
+1. Rozbal celý ZIP a spusť **AV-FC5.cmd**. Nepotřebuješ účet ani Git. Starý launcher stačí vyměnit jednou.
+2. Launcher připraví [oficiální Mod Installer](https://downloads.fcmodding.com/all/mod-installer/) v `%LOCALAPPDATA%\AV-FC5\FCModInstaller`. Existující instalaci v této složce zachová. Pro jinou instalaci použij **Změnit složku**, vyber `FC5ModInstaller.exe` a klikni na **Aktualizovat nyní**.
+3. Po stažení změn vyber **Spustit Mod Installer**. Při prvním spuštění najdi `FarCry5.exe`. Domluv se s hostitelem na výběru modů, zaškrtni je v kategorii **AV** a klikni na **Instalovat**. Před instalací zálohuj pozice a ukonči hru. Hru pak spusť přes Steam.
+4. Pro čtyři hráče je zvlášť potřeba [CoopUnlock](https://github.com/zooloo-01/FarCry5-CoopUnlock). Launcher nekopíruje osobní profil hostitele ani nastavení modů.
 
-Spouštěč používá vlastní složku. Pokud už používáš jinou instalaci Mod Installeru a chceš její nastavení, postupuj ručně. Pro hraní ve čtyřech je zvlášť potřeba [CoopUnlock](https://github.com/zooloo-01/FarCry5-CoopUnlock). Pro samotných deset modů ho nepotřebuješ.
+## Kontrola a aktualizace
+
+- **Obnovit seznam** jen porovná místní balíčky s větví main. **Aktualizovat nyní** stáhne chybějící a změněné balíčky. Při otevřené hře nebo instalátoru se zápis zablokuje.
+- Kontrola a automatické aktualizace při spuštění jsou ve výchozím stavu zapnuté. Nastavení se ukládá do `%LOCALAPPDATA%\AV-FC5\launcher.json`. Při výpadku internetu můžeš otevřít už připravený instalátor.
+- **Aktuální** označuje soubor v instalátoru. Změny do hry přenese až **Instalovat**. Nové mody se automaticky nezaškrtnou.
+- Launcher ověřuje SHA-256 podle seznamu ze stejného commitu. Staré verze zálohuje v `Backups` vedle `FC5ModInstaller.exe`. Ostatní soubory nemaže. Automaticky aktualizuje jen balíčky A3. Novou verzi samotného launcheru stáhneš odkazem nahoře.
 
 ## Ruční instalace
 
@@ -37,7 +42,7 @@ Pro první zkoušku násobení doporučujeme zapnout jen jeden násobič na 2×.
 
 ## Kontrola stažených souborů
 
-V rozbalené složce otevři PowerShell a spusť
+Pro ruční kontrolu stáhni celý [zdrojový ZIP](https://github.com/TheBeckeros/FC5-AV-Mods/archive/refs/heads/main.zip). V rozbalené složce otevři PowerShell a spusť
 
 ```powershell
 Get-Content .\SHA256SUMS | ForEach-Object {

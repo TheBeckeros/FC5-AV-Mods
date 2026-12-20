@@ -15,4 +15,4 @@ Na novém PC použij `AV-FC5.cmd` nebo pro přípravu bez spuštění okna `powe
 
 ## Aktualizace distribuce
 
-Sdílej jen deset názvů uvedených v README. Používej výslovný seznam souborů. Nepřenášej celý pracovní adresář, osobní profil, logy, zálohy ani herní pozice. Ověř čitelnost archivů a jejich popisy, aktualizuj SHA256SUMS a zkontroluj seznam připravených souborů před commitem. Zachovej soukromou viditelnost a původní autorství.
+Sdílej jen deset názvů uvedených v README. Používej výslovný seznam souborů. Nepřenášej celý pracovní adresář, osobní profil, logy, zálohy ani herní pozice. Ověř čitelnost archivů a jejich popisy, aktualizuj SHA256SUMS a zkontroluj seznam připravených souborů před commitem. Neměň viditelnost veřejného repozitáře. Zachovej původní autorství. Do ZIPu launcheru patří pouze AV-FC5.cmd, launcher.ps1, updates.ps1 a setup.ps1.

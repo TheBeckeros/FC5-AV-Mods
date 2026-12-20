@@ -1,4 +1,4 @@
-param([string]$Root = "$env:LOCALAPPDATA\AV-FC5", [switch]$NoLaunch, [string]$Archive)
+param([string]$Root = "$env:LOCALAPPDATA\AV-FC5", [switch]$NoLaunch, [string]$Archive, [switch]$InstallerOnly)
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 $expected = 'EE8FA1745B55E8E5221B97FF716C1DE273C724F1977BA52E13DE96212217BFED'
@@ -10,6 +10,7 @@ if ((!$NoLaunch -or (Test-Path -LiteralPath $homeDir)) -and
     throw 'Ukonci Far Cry 5 a Mod Installer a spust pripravu znovu.'
 }
 $items = @{}
+if (!$InstallerOnly) {
 foreach ($line in (Get-Content -LiteralPath (Join-Path $PSScriptRoot 'SHA256SUMS'))) {
     if ($line -cnotmatch '^([a-f0-9]{64})  packages/(AV [A-Za-z0-9 ._-]+\.a3)$') { throw 'Chybny seznam souboru.' }
     $name = $Matches[2]
@@ -19,6 +20,7 @@ foreach ($line in (Get-Content -LiteralPath (Join-Path $PSScriptRoot 'SHA256SUMS
     $items.Add($name, $hash)
 }
 if ($items.Count -ne 10) { throw 'Chybi balicky.' }
+}
 if (!(Test-Path -LiteralPath $exe -PathType Leaf)) {
     if (Test-Path -LiteralPath $homeDir) { throw "Neuplna instalace v $homeDir. Zkontroluj slozku." }
     New-Item -ItemType Directory -Force -Path $Root | Out-Null
@@ -37,6 +39,7 @@ if (!(Test-Path -LiteralPath $exe -PathType Leaf)) {
     if (Test-Path -LiteralPath $download) { Remove-Item -LiteralPath $download }
     [IO.Directory]::Delete($work)
 }
+if ($InstallerOnly) { return }
 $backup = Join-Path $Root ('Backups\' + (Get-Date -Format 'yyyyMMdd-HHmmss-fff'))
 $changed = 0
 foreach ($name in $items.Keys) {
